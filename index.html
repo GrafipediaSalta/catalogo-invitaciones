@@ -38,10 +38,12 @@
   section{margin-top:44px}
   h2{font-size:22px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
   .muestras{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-  .muestra{background:var(--card);border-radius:18px;padding:22px;box-shadow:0 6px 20px rgba(20,60,55,.08);border:1px solid #e3efec;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+  .muestra{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(20,60,55,.08);border:1px solid #e3efec;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
   .muestra:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(20,60,55,.14)}
-  .muestra .emoji{font-size:32px}
-  .muestra .titulo{font-weight:700;font-size:17px;margin:10px 0 4px}
+  .muestra .thumb{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:#eef5f3}
+  .muestra .info{padding:16px 18px 18px}
+  .muestra .emoji{font-size:22px}
+  .muestra .titulo{font-weight:700;font-size:17px;margin:8px 0 4px}
   .muestra .ver{color:var(--azul);font-weight:600;font-size:14px}
   .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
   .card{display:block;text-decoration:none;color:var(--ink);background:var(--card);border-radius:14px;overflow:hidden;border:1px solid #e3efec;box-shadow:0 3px 10px rgba(20,60,55,.06);transition:transform .15s ease}
@@ -69,19 +71,28 @@
     <h2>✨ Muestras en vivo</h2>
     <div class="muestras">
       <a class="muestra" href="https://grafipediasalta.github.io/invitacion-cumple-muestra/" target="_blank" rel="noopener">
-        <div class="emoji">🎉</div>
-        <div class="titulo">Cumpleaños (demo)</div>
-        <div class="ver">Ver muestra →</div>
+        <img class="thumb" src="a/preview-cumple.webp" alt="Vista previa: Cumpleaños (demo)" loading="lazy">
+        <div class="info">
+          <div class="emoji">🎉</div>
+          <div class="titulo">Cumpleaños (demo)</div>
+          <div class="ver">Ver muestra →</div>
+        </div>
       </a>
       <a class="muestra" href="https://grafipediasalta.github.io/invitacion-mateo-heroe/?v=2" target="_blank" rel="noopener">
-        <div class="emoji">🦸</div>
-        <div class="titulo">Mateo — Héroe</div>
-        <div class="ver">Ver muestra →</div>
+        <img class="thumb" src="a/preview-mateo-heroe.webp" alt="Vista previa: Mateo — Héroe" loading="lazy">
+        <div class="info">
+          <div class="emoji">🦸</div>
+          <div class="titulo">Mateo — Héroe</div>
+          <div class="ver">Ver muestra →</div>
+        </div>
       </a>
       <a class="muestra" href="https://grafipediasalta.github.io/invitacion-mateo/" target="_blank" rel="noopener">
-        <div class="emoji">🎈</div>
-        <div class="titulo">Mateo — clásica</div>
-        <div class="ver">Ver muestra →</div>
+        <img class="thumb" src="a/preview-mateo.webp" alt="Vista previa: Mateo — clásica" loading="lazy">
+        <div class="info">
+          <div class="emoji">🎈</div>
+          <div class="titulo">Mateo — clásica</div>
+          <div class="ver">Ver muestra →</div>
+        </div>
       </a>
     </div>
   </section>
