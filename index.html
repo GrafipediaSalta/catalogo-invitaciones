@@ -1,284 +1,151 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Invitaciones Digitales · Catálogo Grafipedia</title>
+<title>Invitaciones digitales · Grafipedia</title>
 <meta name="description" content="Catálogo de invitaciones digitales Grafipedia: bodas, XV, cumpleaños, bautismos y baby showers. Mirá las muestras en vivo y pedí la tuya por WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Grafipedia">
-<meta property="og:title" content="Invitaciones Digitales · Catálogo Grafipedia">
-<meta property="og:description" content="Mirá las muestras en vivo y elegí tu estilo. Invitaciones para bodas, XV, cumpleaños, bautismos y baby showers.">
+<meta property="og:title" content="Invitaciones digitales · Grafipedia">
+<meta property="og:description" content="Catálogo de invitaciones digitales Grafipedia: bodas, XV, cumpleaños, bautismos y baby showers. Mirá las muestras en vivo y pedí la tuya por WhatsApp.">
 <meta property="og:url" content="https://grafipediasalta.github.io/catalogo-invitaciones/">
-<meta property="og:image" content="https://grafipediasalta.github.io/catalogo-invitaciones/vista-previa-v2.jpg">
+<meta property="og:image" content="https://grafipediasalta.github.io/catalogo-invitaciones/vista-previa-v3.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Catálogo de invitaciones digitales Grafipedia">
+<meta property="og:image:alt" content="Tres invitaciones digitales de Grafipedia en celulares">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://grafipediasalta.github.io/catalogo-invitaciones/vista-previa-v2.jpg">
-<link rel="icon" href="logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --verde:#1a8f72;
-    --azul:#1e6fa8;
-    --grad:linear-gradient(135deg,var(--verde),var(--azul));
-    --ink:#16302e;
-    --bg:#f4faf8;
-    --card:#ffffff;
-    --muted:#4d6b65;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-  .wrap{max-width:980px;margin:0 auto;padding:0 20px 60px}
-  header{background:var(--grad);color:#fff;position:relative;overflow:hidden;padding:0 20px}
-  .btn-wa{position:absolute;top:18px;right:20px;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-weight:600;font-size:14px;backdrop-filter:blur(3px)}
-  .btn-wa:hover{background:#fff;color:var(--azul)}
-  .hero-i{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;max-width:980px;margin:0 auto;padding:56px 0 50px}
-  .hero-i img.logo{width:84px;height:auto;background:#fff;border-radius:20px;padding:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);margin-bottom:18px}
-  .hero-i h1{font-size:clamp(26px,5vw,38px);margin:0 0 10px}
-  .hero-i p{opacity:.95;max-width:460px;font-size:17px;margin:0}
-  .collage{position:relative;height:280px}
-  .collage img{position:absolute;width:30%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
-  .collage img:nth-child(1){left:0%;top:64px;transform:rotate(-14deg);z-index:5}
-  .collage img:nth-child(2){left:13%;top:42px;transform:rotate(-8deg);z-index:7}
-  .collage img:nth-child(3){left:26%;top:32px;transform:rotate(-2deg);z-index:9}
-  .collage img:nth-child(4){left:39%;top:32px;transform:rotate(2deg);z-index:10}
-  .collage img:nth-child(5){left:52%;top:42px;transform:rotate(8deg);z-index:7}
-  .collage img:nth-child(6){left:65%;top:64px;transform:rotate(14deg);z-index:5}
-  @media (max-width:760px){.hero-i{grid-template-columns:1fr;text-align:center;padding:40px 0 56px}.hero-i img.logo{margin-left:auto;margin-right:auto}.collage{height:210px;margin-top:6px}.btn-wa{position:static;display:flex;width:max-content;margin:14px auto 0}}
-  section{margin-top:44px}
-  h2{font-size:22px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
-  .muestras{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-  .muestra{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(20,60,55,.08);border:1px solid #e3efec;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
-  .muestra:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(20,60,55,.14)}
-  .muestra .thumb{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block;background:#eef5f3}
-  .muestra .info{padding:16px 18px 18px}
-  .muestra .titulo{font-weight:700;font-size:17px;margin:0 0 4px}
-  .muestra .ver{color:var(--azul);font-weight:600;font-size:14px}
-  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
-  .card{display:block;text-decoration:none;color:var(--ink);background:var(--card);border-radius:14px;overflow:hidden;border:1px solid #e3efec;box-shadow:0 3px 10px rgba(20,60,55,.06);transition:transform .15s ease}
-  .card:hover{transform:translateY(-2px)}
-  .card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:#eef5f3}
-  .card span{display:block;padding:8px 10px;font-size:13px;font-weight:600;text-align:center}
-  .pdf-box{background:var(--card);border-radius:18px;padding:26px;text-align:center;border:1px solid #e3efec;box-shadow:0 6px 20px rgba(20,60,55,.08)}
-  .btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:12px 26px;border-radius:999px;background:linear-gradient(135deg,#157a61,var(--azul));color:#fff;font-weight:700;text-decoration:none;box-shadow:0 6px 16px rgba(20,60,55,.25)}
-  .flyer{display:block;max-width:280px;margin:0 auto;border-radius:16px;box-shadow:0 10px 26px rgba(20,60,55,.15)}
-  footer{text-align:center;margin-top:56px;color:var(--muted);font-size:14px}
-  footer a{white-space:nowrap;color:var(--azul);font-weight:600;text-decoration:none}
-  .volver-home{position:fixed;top:14px;left:14px;z-index:50;background:rgba(0,0,0,.35);color:#fff;font-size:13px;font-weight:600;text-decoration:none;padding:6px 14px;border-radius:999px;backdrop-filter:blur(4px)}
-  .volver-home:hover{background:rgba(0,0,0,.55)}
-
-  /* portada con imagen */
-  header{background:linear-gradient(90deg,#036d59 0%,#018475 25%,#01837f 38%,#017c86 50%,#007087 62%,#005f86 75%,#00507a 100%);isolation:isolate}
-  header::before,header::after{content:"";position:absolute;top:0;bottom:0;width:210px;background-repeat:no-repeat;background-size:auto 100%;z-index:-1;pointer-events:none;}
-  header::before{left:clamp(-110px,calc((100% - 980px)/2 - 200px),0px);background-image:url(fondo-izq.webp);background-position:left center}
-  header::after{right:clamp(-110px,calc((100% - 980px)/2 - 200px),0px);background-image:url(fondo-der.webp);background-position:right center}
-  header h1,header p{text-shadow:0 2px 10px rgba(0,0,0,.45)}
-  .btn-wa{background:rgba(10,45,50,.6)}
-  @media (max-width:760px){
-    header{background:linear-gradient(rgba(10,55,60,.28),rgba(10,45,70,.28)),url(fondo-celular.webp) center/cover no-repeat}
-    header::before,header::after{display:none}
-  }
-  @media (max-width:760px){.btn-wa{margin-top:62px!important}}
-  h1,h2,.muestra .titulo,.card span{font-family:"Lora",Georgia,serif;font-weight:600}
-
-  a:focus-visible{outline:3px solid #0b4f7a;outline-offset:3px;box-shadow:0 0 0 3px #fff}
-  @media (prefers-reduced-motion:reduce){.muestra,.card{transition:none}.muestra:hover,.card:hover{transform:none}}
-</style>
+<link rel="icon" href="/logo.png">
+<!-- Diseño compartido: estilo.css, sitio.js y visor.js viven en el repositorio de la portada -->
+<link rel="stylesheet" href="/estilo.css?v=3">
 </head>
 <body>
-
-<a class="volver-home" href="https://grafipediasalta.github.io/">← Grafipedia</a>
-
-<header>
-  <a class="btn-wa" href="https://wa.me/5493873057680?text=Hola%2C%20Grafipedia.%20Vi%20el%20cat%C3%A1logo%20y%20quisiera%20informaci%C3%B3n%20sobre%20sus%20invitaciones%20digitales." target="_blank" rel="noopener">Escribinos por WhatsApp</a>
-  <div class="hero-i">
-    <div>
-      <img class="logo" src="logo.png" alt="Grafipedia" width="400" height="270">
-      <h1>Invitaciones Digitales</h1>
-      <p>Catálogo Grafipedia · bodas, XV, cumpleaños, bautismos y baby showers, listas para compartir por WhatsApp.</p>
+<header class="cabeza">
+  <div class="barra">
+    <a class="logo" href="/"><img src="/img/logo-todo-blanco.webp" alt="Grafipedia, inicio" width="400" height="270"></a>
+    <nav aria-label="Catálogos">
+      <a href="/catalogo-invitaciones/" aria-current=page>Invitaciones</a>
+      <a href="/tarjetas/">Tarjetas web</a>
+      <a href="/catalogo/">Agendas</a>
+    </nav>
+    <a class="boton claro" href="https://wa.me/5493873057680?text=Hola%2C%20Grafipedia.%20Vi%20el%20cat%C3%A1logo%20y%20quisiera%20informaci%C3%B3n%20sobre%20sus%20invitaciones%20digitales." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div class="portada">
+    <div class="texto">
+      <h1>Una invitación digital para cada fiesta</h1>
+      <p>Bodas, XV, cumpleaños, bautismos y baby showers, listas para compartir por WhatsApp. Abrí una muestra y probala como si fueras un invitado.</p>
+      <div class="botones">
+        <a class="boton claro" href="#muestras">Ver muestras en vivo</a>
+        <a class="boton linea" href="#estilos">Ver los 16 estilos</a>
+      </div>
     </div>
-    <div class="collage" aria-hidden="true">
-      <img src="a/Catalogo-V5_12_boda-bordo.webp" alt="" width="480" height="600">
-      <img src="a/Catalogo-V5_09_xv-rosa-y-dorado.webp" alt="" width="480" height="600">
-      <img src="a/Catalogo-V5_01_jardin-salvia.webp" alt="" width="480" height="600">
-      <img src="a/Catalogo-V5_16_fiesta-capibara.webp" alt="" width="480" height="600">
-      <img src="a/Catalogo-V5_14_baby-shower.webp" alt="" width="480" height="600">
-      <img src="a/Catalogo-V5_03_gala-dorada.webp" alt="" width="480" height="600">
+    <div class="trio" aria-hidden="true">
+      <span class="fono"><img src="/img/invitacion-boda-muestra.webp" alt="" width="520" height="1125"></span>
+      <span class="fono"><img src="/img/invitacion-xv-quince-estrellas.webp" alt="" width="520" height="1125"></span>
+      <span class="fono"><img src="/img/invitacion-xv-bordado.webp" alt="" width="520" height="1125"></span>
     </div>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section>
+<main>
+<section class="seccion invita vivas" id="muestras">
+  <div class="encabezado">
     <h2>Muestras en vivo</h2>
-    <div class="muestras">
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-boda-muestra/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-boda-cafayate.webp" alt="Vista previa: Boda — Postal de Cafayate" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">Boda — Postal de Cafayate</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-cumple-muestra/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-cumple.webp" alt="Vista previa: Cumpleaños (demo)" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">Cumpleaños (demo)</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-mateo-heroe/?v=2" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-mateo-heroe.webp" alt="Vista previa: Mateo — Héroe" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">Mateo — Héroe</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-mateo/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-mateo.webp" alt="Vista previa: Mateo — 3 añitos, Capibaras" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">Mateo — 3 añitos (Capibaras)</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-xv-pase-vip/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-xv-pase-vip.webp" alt="Vista previa: XV — Pase VIP" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">XV — Pase VIP</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-xv-diario/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-xv-diario.webp" alt="Vista previa: XV — Diario de mis 15" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">XV — Diario de mis 15</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-circulo-beltane/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-circulo-beltane.webp" alt="Vista previa: Círculo de mujeres — Beltane" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">Círculo de mujeres — Beltane</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-xv-quince-estrellas/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-xv-quince-estrellas.webp" alt="Vista previa: XV — Quince estrellas" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">XV — Quince estrellas</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-xv-bordado/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-xv-bordado.webp" alt="Vista previa: XV — Bordado a mano" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">XV — Bordado a mano</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-      <a class="muestra" href="https://grafipediasalta.github.io/invitacion-cumple-expedicion-jurasica/" target="_blank" rel="noopener">
-        <img class="thumb" src="a/preview-cumple-expedicion-jurasica.webp" alt="Vista previa: Cumple — Expedición Jurásica" loading="lazy" width="1200" height="630">
-        <div class="info">
-          <div class="titulo">Cumple — Expedición Jurásica</div>
-          <div class="ver">Ver muestra →</div>
-        </div>
-      </a>
-    </div>
-  </section>
+    <p>Cada una se abre con un toque: un sobre, un candado, una bola de cristal.</p>
+  </div>
+  <div class="filtros" role="group" aria-label="Filtrar por evento">
+    <button type="button" data-f="" aria-pressed="true">Todas</button>
+    <button type="button" data-f="boda" aria-pressed="false">Bodas</button>
+    <button type="button" data-f="xv" aria-pressed="false">XV años</button>
+    <button type="button" data-f="cumple" aria-pressed="false">Cumpleaños</button>
+    <button type="button" data-f="otros" aria-pressed="false">Otros encuentros</button>
+  </div>
+  <ul class="muestras">
+    <li data-e="boda"><a href="https://grafipediasalta.github.io/invitacion-boda-muestra/" target="_blank" rel="noopener"><img src="/img/invitacion-boda-muestra.webp" alt="" width="520" height="1125" loading="lazy"><b>Postal de Cafayate</b><span>Boda</span></a></li>
+    <li data-e="cumple"><a href="https://grafipediasalta.github.io/invitacion-cumple-muestra/" target="_blank" rel="noopener"><img src="a/fono-cumple-muestra.webp" alt="" width="520" height="1125" loading="lazy"><b>Castillo encantado</b><span>Cumpleaños</span></a></li>
+    <li data-e="cumple"><a href="https://grafipediasalta.github.io/invitacion-mateo-heroe/?v=2" target="_blank" rel="noopener"><img src="a/fono-mateo-heroe.webp" alt="" width="520" height="1125" loading="lazy"><b>Mateo, héroe</b><span>Cumpleaños</span></a></li>
+    <li data-e="cumple"><a href="https://grafipediasalta.github.io/invitacion-mateo/" target="_blank" rel="noopener"><img src="a/fono-mateo.webp" alt="" width="520" height="1125" loading="lazy"><b>Mateo, 3 añitos con capibaras</b><span>Cumpleaños</span></a></li>
+    <li data-e="xv"><a href="https://grafipediasalta.github.io/invitacion-xv-pase-vip/" target="_blank" rel="noopener"><img src="/img/invitacion-xv-pase-vip.webp" alt="" width="520" height="1125" loading="lazy"><b>Pase VIP</b><span>XV años</span></a></li>
+    <li data-e="xv"><a href="https://grafipediasalta.github.io/invitacion-xv-diario/" target="_blank" rel="noopener"><img src="/img/invitacion-xv-diario.webp" alt="" width="520" height="1125" loading="lazy"><b>Diario de mis 15</b><span>XV años</span></a></li>
+    <li data-e="otros"><a href="https://grafipediasalta.github.io/invitacion-circulo-beltane/" target="_blank" rel="noopener"><img src="/img/invitacion-circulo-beltane.webp" alt="" width="520" height="1125" loading="lazy"><b>Beltane</b><span>Círculo de mujeres</span></a></li>
+    <li data-e="xv"><a href="https://grafipediasalta.github.io/invitacion-xv-quince-estrellas/" target="_blank" rel="noopener"><img src="/img/invitacion-xv-quince-estrellas.webp" alt="" width="520" height="1125" loading="lazy"><b>Quince estrellas</b><span>XV años</span></a></li>
+    <li data-e="xv"><a href="https://grafipediasalta.github.io/invitacion-xv-bordado/" target="_blank" rel="noopener"><img src="/img/invitacion-xv-bordado.webp" alt="" width="520" height="1125" loading="lazy"><b>Bordado a mano</b><span>XV años</span></a></li>
+    <li data-e="cumple"><a href="https://grafipediasalta.github.io/invitacion-cumple-expedicion-jurasica/" target="_blank" rel="noopener"><img src="/img/invitacion-cumple-expedicion-jurasica.webp" alt="" width="520" height="1125" loading="lazy"><b>Expedición Jurásica</b><span>Cumpleaños</span></a></li>
+  </ul>
+</section>
 
-  <section>
-    <h2>Estilos disponibles</h2>
-    <div class="grid">
-<a class="card" href="imagenes/Catalogo-V5_01_jardin-salvia.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_01_jardin-salvia.webp" alt="Jardín Salvia" loading="lazy" width="480" height="600">
-  <span>Jardín Salvia</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_02_linea-pura.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_02_linea-pura.webp" alt="Línea Pura" loading="lazy" width="480" height="600">
-  <span>Línea Pura</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_03_gala-dorada.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_03_gala-dorada.webp" alt="Gala Dorada" loading="lazy" width="480" height="600">
-  <span>Gala Dorada</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_04_atardecer-boho.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_04_atardecer-boho.webp" alt="Atardecer Boho" loading="lazy" width="480" height="600">
-  <span>Atardecer Boho</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_05_nube-de-acuarela.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_05_nube-de-acuarela.webp" alt="Nube de Acuarela" loading="lazy" width="480" height="600">
-  <span>Nube de Acuarela</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_06_agenda-ejecutiva.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_06_agenda-ejecutiva.webp" alt="Agenda Ejecutiva" loading="lazy" width="480" height="600">
-  <span>Agenda Ejecutiva</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_07_lazo-coquette.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_07_lazo-coquette.webp" alt="Lazo Coquette" loading="lazy" width="480" height="600">
-  <span>Lazo Coquette</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_08_rayas-mediterraneo.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_08_rayas-mediterraneo.webp" alt="Rayas Mediterráneo" loading="lazy" width="480" height="600">
-  <span>Rayas Mediterráneo</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_09_xv-rosa-y-dorado.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_09_xv-rosa-y-dorado.webp" alt="XV Rosa y Dorado" loading="lazy" width="480" height="600">
-  <span>XV Rosa y Dorado</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_10_xv-celeste.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_10_xv-celeste.webp" alt="XV Celeste" loading="lazy" width="480" height="600">
-  <span>XV Celeste</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_11_xv-lila.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_11_xv-lila.webp" alt="XV Lila" loading="lazy" width="480" height="600">
-  <span>XV Lila</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_12_boda-bordo.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_12_boda-bordo.webp" alt="Boda Bordó" loading="lazy" width="480" height="600">
-  <span>Boda Bordó</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_13_boda-esmeralda.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_13_boda-esmeralda.webp" alt="Boda Esmeralda" loading="lazy" width="480" height="600">
-  <span>Boda Esmeralda</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_14_baby-shower.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_14_baby-shower.webp" alt="Baby Shower" loading="lazy" width="480" height="600">
-  <span>Baby Shower</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_15_bautismo.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_15_bautismo.webp" alt="Bautismo" loading="lazy" width="480" height="600">
-  <span>Bautismo</span>
-</a>
-<a class="card" href="imagenes/Catalogo-V5_16_fiesta-capibara.webp" target="_blank" rel="noopener">
-  <img src="a/Catalogo-V5_16_fiesta-capibara.webp" alt="Fiesta Capibara" loading="lazy" width="480" height="600">
-  <span>Fiesta Capibara</span>
-</a>
-    </div>
-  </section>
+<section class="seccion" id="estilos">
+  <div class="encabezado">
+    <h2>16 estilos para personalizar</h2>
+    <p>Tocá uno para verlo en grande, con su apertura, su portada, su interior y su paleta. Lo adaptamos a tus nombres y tu fecha.</p>
+  </div>
+  <div class="rejilla">
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_01_jardin-salvia.webp"><img src="a/Catalogo-V5_01_jardin-salvia.webp" alt="" width="480" height="600" loading="lazy">Jardín Salvia</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_02_linea-pura.webp"><img src="a/Catalogo-V5_02_linea-pura.webp" alt="" width="480" height="600" loading="lazy">Línea Pura</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_03_gala-dorada.webp"><img src="a/Catalogo-V5_03_gala-dorada.webp" alt="" width="480" height="600" loading="lazy">Gala Dorada</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_04_atardecer-boho.webp"><img src="a/Catalogo-V5_04_atardecer-boho.webp" alt="" width="480" height="600" loading="lazy">Atardecer Boho</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_05_nube-de-acuarela.webp"><img src="a/Catalogo-V5_05_nube-de-acuarela.webp" alt="" width="480" height="600" loading="lazy">Nube de Acuarela</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_06_agenda-ejecutiva.webp"><img src="a/Catalogo-V5_06_agenda-ejecutiva.webp" alt="" width="480" height="600" loading="lazy">Agenda Ejecutiva</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_07_lazo-coquette.webp"><img src="a/Catalogo-V5_07_lazo-coquette.webp" alt="" width="480" height="600" loading="lazy">Lazo Coquette</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_08_rayas-mediterraneo.webp"><img src="a/Catalogo-V5_08_rayas-mediterraneo.webp" alt="" width="480" height="600" loading="lazy">Rayas Mediterráneo</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_09_xv-rosa-y-dorado.webp"><img src="a/Catalogo-V5_09_xv-rosa-y-dorado.webp" alt="" width="480" height="600" loading="lazy">XV Rosa y Dorado</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_10_xv-celeste.webp"><img src="a/Catalogo-V5_10_xv-celeste.webp" alt="" width="480" height="600" loading="lazy">XV Celeste</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_11_xv-lila.webp"><img src="a/Catalogo-V5_11_xv-lila.webp" alt="" width="480" height="600" loading="lazy">XV Lila</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_12_boda-bordo.webp"><img src="a/Catalogo-V5_12_boda-bordo.webp" alt="" width="480" height="600" loading="lazy">Boda Bordó</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_13_boda-esmeralda.webp"><img src="a/Catalogo-V5_13_boda-esmeralda.webp" alt="" width="480" height="600" loading="lazy">Boda Esmeralda</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_14_baby-shower.webp"><img src="a/Catalogo-V5_14_baby-shower.webp" alt="" width="480" height="600" loading="lazy">Baby Shower</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_15_bautismo.webp"><img src="a/Catalogo-V5_15_bautismo.webp" alt="" width="480" height="600" loading="lazy">Bautismo</button>
+    <button type="button" class="lamina" data-src="imagenes/Catalogo-V5_16_fiesta-capibara.webp"><img src="a/Catalogo-V5_16_fiesta-capibara.webp" alt="" width="480" height="600" loading="lazy">Fiesta Capibara</button>
+  </div>
+  <div class="descarga">
+    <div><h3>El catálogo completo en PDF</h3><p class="gris">Los 16 estilos en un solo archivo, para mostrar o imprimir.</p></div>
+    <a class="boton" href="Catalogo-Grafipedia-V5.pdf" target="_blank" rel="noopener">Descargar el PDF</a>
+  </div>
+</section>
 
-  <section>
-    <h2>Catálogo completo</h2>
-    <div class="pdf-box">
-      <p style="margin:0 0 4px;color:var(--muted)">Los 16 estilos en un solo PDF, listos para mostrar o imprimir.</p>
-      <a class="btn" href="Catalogo-Grafipedia-V5.pdf" target="_blank" rel="noopener">Descargar catálogo PDF</a>
-    </div>
-  </section>
+<section class="seccion impresos">
+  <div>
+    <h2>También diseñamos lo impreso</h2>
+    <p>Flyers, banners, folletos, tarjetas y otros artículos de papelería para tu negocio o tu evento.</p>
+  </div>
+  <a class="boton" href="https://wa.me/5493873057680?text=Hola%2C%20Grafipedia.%20Quisiera%20informaci%C3%B3n%20sobre%20el%20dise%C3%B1o%20de%20flyers%2C%20banners%2C%20folletos%20y%20art%C3%ADculos%20de%20papeler%C3%ADa." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+</section>
 
-  <section>
-    <h2>Diseño de flyers, banners, folletos y artículos de papelería</h2>
-    <div class="pdf-box">
-      <p style="margin:0 0 4px;color:var(--muted)">Piezas de diseño impreso para tu negocio o evento: flyers, banners, folletos, tarjetas y más. Muy pronto vas a poder ver ejemplos acá.</p>
-      <a class="btn" href="https://wa.me/5493873057680?text=Hola%2C%20Grafipedia.%20Quisiera%20informaci%C3%B3n%20sobre%20el%20dise%C3%B1o%20de%20flyers%2C%20banners%2C%20folletos%20y%20art%C3%ADculos%20de%20papeler%C3%ADa." target="_blank" rel="noopener">Consultar por WhatsApp</a>
-    </div>
-  </section>
-
-  <footer>
-    <p><a href="https://wa.me/5493873057680" target="_blank" rel="noopener">WhatsApp 387 305-7680</a> · <a href="https://www.instagram.com/grafipediasalta/" target="_blank" rel="noopener">Instagram @grafipediasalta</a></p>
-  </footer>
-
+<section class="seccion cierre">
+  <h2>Contanos qué festejás</h2>
+  <p>Mandanos el evento, la fecha y el estilo que más te gustó, y te pasamos el presupuesto.</p>
+  <div class="botones"><a class="boton claro" href="https://wa.me/5493873057680?text=Hola%2C%20Grafipedia.%20Quiero%20una%20invitaci%C3%B3n%20digital.%20Mi%20evento%20es%3A%20" target="_blank" rel="noopener">Pedir mi invitación por WhatsApp</a></div>
+</section>
 </main>
+
+<footer>
+  <img src="/img/logo-blanco.webp" alt="Grafipedia" width="400" height="270">
+  <div>
+    <a href="https://wa.me/5493873057680" target="_blank" rel="noopener">WhatsApp 387 305-7680</a>
+    <a href="https://wa.me/5493874432430" target="_blank" rel="noopener">WhatsApp 387 443-2430</a>
+  </div>
+  <div>
+    <a href="https://www.instagram.com/grafipediasalta/" target="_blank" rel="noopener">Instagram @grafipediasalta</a>
+    <a href="https://grafipedia.tiendup.com" target="_blank" rel="noopener">Tienda: grafipedia.tiendup.com</a>
+  </div>
+  <p>Diseño editorial en Salta, Argentina</p>
+</footer>
+<script src="/visor.js?v=3"></script>
+<script>
+{
+  const fs = document.querySelectorAll('[data-f]');
+  for (const b of fs) b.addEventListener('click', () => {
+    for (const x of fs) x.setAttribute('aria-pressed', x === b);
+    for (const li of document.querySelectorAll('[data-e]')) li.hidden = !!b.dataset.f && li.dataset.e !== b.dataset.f;
+  });
+  const ls = [...document.querySelectorAll('.lamina')];
+  const lista = ls.map(b => ({
+    src: b.dataset.src, texto: b.textContent.trim(),
+    pedir: 'https://wa.me/5493873057680?text=' + encodeURIComponent(`Hola, Grafipedia. Me gustó el estilo «${b.textContent.trim()}» para mi invitación. Mi evento es: `)
+  }));
+  ls.forEach((b, i) => b.addEventListener('click', () => visor.abrir(lista, i)));
+}
+</script>
 </body>
 </html>
